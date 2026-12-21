@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 视频局部修复"
+  short_description: "把视频中的糊脸、错手或饰品漂移拆成局部帧，重绘后对齐合成并对比"
+  default_prompt: "请用 $ai-video-repair 修复这段视频中的局部问题，保留原动作和音轨，先给我看同帧对比。"
